@@ -7,8 +7,8 @@
 3. Since speed is determined by cadence and gear, the field speed should really never have been in the class. So remove it. You will have to remove all reference to it. So delete the speedUp and applyBrakes methods and change the printStates method to print the speed by invoking the mySpeed() method.
 
 4. In the Bicycle class the gear the bike is in is represented by the field "int gear" where the integer is the gear measured  in inches. Let's represent the gear more realistically as a new Class Gear. This class will have two fields 
-1. "int chainRingTeeth"
-2. "int sprocketTeeth"
+* "int chainRingTeeth"
+* "int sprocketTeeth"
 and one method "int computeGearInches()" return the size of the gear as an int  using the formula found in [wikipedia Gear Inches](https://en.wikipedia.org/wiki/Gear_inches)
 
 5. In the Bicycle class, change the field "int gear" to "Gear gear" and make changes so the code works.  You will have to figure out a way to replace the changeGear method and to compute speed correctly.
