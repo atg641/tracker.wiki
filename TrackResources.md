@@ -16,4 +16,4 @@
 
 [goog maps api samples github](https://github.com/googlemaps/android-samples)
 
-[goldenChetah](http://www.goldencheetah.org/#section-science)  desktop app that imports tracks for analysis
+[goldenChetah](http://www.goldencheetah.org/#section-science)  desktop app that imports tracks for analysis, QT C++ in GitHub
